@@ -1,53 +1,32 @@
 
-import { useEffect, useRef, useState } from 'react'
+import { useState } from 'react'
 import { NavbarSmall } from '@/components/modals/NavbarSmall'
-import menuIcon from '@/assets/icons/menu.svg'
-import closeIcon from '@/assets/icons/close.svg'
 import './styles/NavbarModal.css'
 
 export function NavbarModal() {
-    const [isOpen, setIsOpen] = useState(false)
-    const menuButtonRef = useRef(null)
-    const menuPanelRef = useRef(null)
 
-    useEffect(() => {
-        if (!isOpen) {
-            return
-        }
+const [isHidden, setIsHidden] = useState(true);
 
-        document.documentElement.classList.add('menu-open')
-        return () => document.documentElement.classList.remove('menu-open')
-    }, [isOpen])
-
-    useEffect(() => {
-        const closeOnOutsideClick = (event) => {
-            const clickedButton = menuButtonRef.current?.contains(event.target)
-            const clickedPanel = menuPanelRef.current?.contains(event.target)
-
-            if (!clickedButton && !clickedPanel) {
-                setIsOpen(false)
-            }
-        }
-
-        document.addEventListener('pointerdown', closeOnOutsideClick)
-        return () => document.removeEventListener('pointerdown', closeOnOutsideClick)
-    }, [])
-
-    return (
-        <div className="menu-wrapper">
-            <button
-                ref={menuButtonRef}
-                className="menu-cont"
-                type="button"
-                aria-label={isOpen ? 'Close menu' : 'Open menu'}
-                aria-expanded={isOpen}
-                aria-controls="primary-navigation"
-                onClick={() => setIsOpen((open) => !open)}
+    return <>
+        <div className={`menu-cont ${isHidden ? "" : "open"}`}
+            onClick={() => setIsHidden((prev) => !prev)}
             >
-                <img src={isOpen ? closeIcon : menuIcon} alt="" />
-                <span className="menu-label">{isOpen ? 'Close' : 'Menu'}</span>
-            </button>
-            <NavbarSmall isNavHidden={!isOpen} navRef={menuPanelRef} />
+            <svg className={`menu-icon ${isHidden ? "" : "hidden"}`} 
+                xmlns="http://www.w3.org/2000/svg"  
+                viewBox="0 -960 960 960" 
+                >
+                <path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/>
+            </svg>
+            <svg className={`menu-close ${isHidden ? "hidden" : ""}`}
+                xmlns="http://www.w3.org/2000/svg" 
+                viewBox="0 -960 960 960"
+                >
+                <path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/>
+            </svg>
+            <div className={`menu-label ${isHidden ? "" : "hidden"}`}>
+                Menu
+            </div>
         </div>
-    )
+        <NavbarSmall isNavHidden = {isHidden}/>
+    </>
 }

@@ -6,102 +6,59 @@
     left: 120px;
     right: 0;
     top: 20vh;
-    z-index: 5;
+    z-index: 2;
     padding: 0 1.6rem;
     padding-right: calc(1.6rem + 120px);
-    gap: 2rem;
+    gap: 4rem;
     background-color: var(--p-400);
     height: 42px;
     border: 1px solid var(--nt-200);
     border-left: none;
+
+    /* animation */
+    transform: translateX(0);
+    opacity: 1;
+    visibility: visible;
+    transition: transform 0.8s ease, opacity 0.8s ease, visibility 0.3s;
 }
 
 .links-cont.hidden {
     display: none;
-}
 
-.nav-item {
-    position: relative;
+    /* animation */
+    display: flex;
+    transform: translateX(-100%);
+    opacity: 0;
+    visibility: hidden;
 }
 
 .nav-link {
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 0.6rem;
-    min-height: 40px;
-    padding: 0 1.2rem;
-    border: 0;
-    background: transparent;
-    color: var(--nt-050);
-    font: inherit;
-    text-decoration: none;
-    text-align: left;
     cursor: pointer;
 }
 
-.nav-link:hover,
-.nav-link:focus-visible {
+.nav-link {
+    padding: 0 1.2rem;
+    transition: background-color 0.2s ease;
+}
+
+.nav-link:hover {
     background-color: var(--p-300);
 }
 
-.nav-link:focus-visible {
-    outline: 2px solid var(--sc-400);
-    outline-offset: 2px;
+.nav-link-name {
+    color: var(--nt-050);
+    font-size: clamp(1.5rem, 1.45rem + 0.35vw, 1.8rem); 
 }
 
-.nav-home {
-    display: flex;
-    align-items: center;
+.nav-link svg {
+    display: none;
+    height: 24px;
+    width: 24px;
+    fill: var(--p-050);
 }
 
-.nav-arrow {
-    width: 2rem;
-    height: 2rem;
-    flex-shrink: 0;
-    transition: transform 0.15s ease;
-}
-
-.nav-link[aria-expanded="true"] .nav-arrow {
-    transform: rotate(180deg);
-}
-
-@media (max-width: 800px) {
-    .links-cont {
-        position: absolute;
-        top: 7.2rem;
-        left: 1.6rem;
-        right: 1.6rem;
-        flex-direction: column;
-        align-items: stretch;
-        justify-content: flex-start;
-        gap: 0;
-        width: calc(100% - 3.2rem);
-        height: auto;
-        max-height: calc(100vh - 8.8rem);
-        overflow-y: auto;
-        margin: 0 auto;
-        padding: 0.8rem;
-        border: 1px solid var(--nt-200);
-        border-radius: 4px;
-        background-color: var(--p-400);
-    }
-
-    .nav-home,
-    .nav-item {
-        width: 100%;
-    }
-
-    .nav-link {
-        justify-content: space-between;
-        width: 100%;
-        min-height: 4.4rem;
-        padding: 0.8rem 1.2rem;
-    }
-}
-
-@media (min-width: 601px) and (max-width: 800px) {
-    .links-cont {
-        max-width: 40rem;
-    }
+.nav-search, .nav-tools, .nav-help {
+    position: relative;
 }

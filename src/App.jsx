@@ -7,7 +7,7 @@ function App() {
   return (
     <>
       <NavbarModal />
-      <main id="top">
+      <main>
         <Homepage />
       </main>
       <Footer />

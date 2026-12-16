@@ -14,13 +14,6 @@ const [input, setInput] = useState("");
             <div className="main-top">
                 <TopSection />
             </div>
-            <div className="main-search">
-                <SearchBar
-                    setInput={setInput}
-                    input={input}
-                />
-                <p>Doing multiple searches? Use <span className='link'>ABN Lookup tools</span> to help you.</p>
-            </div>
             <div className="main-left">
                 <p>
                     ABN Lookup gives you free access to public Australian Business Number (ABN) information from the Australian Business Register.
@@ -71,6 +64,12 @@ const [input, setInput] = useState("");
                 </p>
             </div>
             <div className="main-right">
+                <SearchBar 
+                    setInput = {setInput}
+                    input = {input}
+                />
+                <p>Doing multiple searches? Use <span className='link'>ABN Lookup tools</span> to help you.</p>
+                
                 <div className="block">
                     <div className="block-header">
                         <div className="block-header-img-cont">
