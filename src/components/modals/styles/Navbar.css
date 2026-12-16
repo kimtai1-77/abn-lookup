@@ -1,0 +1,40 @@
+
+.navbar-cont {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 1.2rem 2.4rem;
+    height: 88px;
+}
+
+.nav-links-cont {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.6rem;
+}
+
+.navbar-img {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-img img {
+    height: 64px;
+    width: auto;
+}
+
+.nav-link {
+    display: flex;
+    padding: 6px 0;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+
+.nav-link svg {
+    height: 1.8rem;
+    width: 1.8rem;
+    fill: currentColor;
+}

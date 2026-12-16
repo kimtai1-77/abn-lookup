@@ -1,0 +1,58 @@
+
+.top-section-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 0 0 8px;
+    margin: 12px 0;
+}
+
+.top-section-cont {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    width: 100%;
+    min-width: 0;
+}
+
+#abn-logo {
+    max-width: 128px;
+    height: auto
+}
+
+.top-section-cont img {
+    display: flex;
+    max-width: calc(50% - 1rem);
+    max-height: 80px;
+    object-fit: contain;
+}
+
+@media (max-width: 800px) {
+    .top-section-wrapper {
+        padding-top: 8rem;
+        margin-top: 0;
+    }
+
+    .top-section-cont {
+        gap: 1.2rem;
+    }
+
+    .top-section-cont img {
+        max-width: min(100%, 24rem);
+        max-height: 6.4rem;
+    }
+
+}
+
+@media (max-width: 600px) {
+    .top-section-cont {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 560px) {
+    .top-section-cont img + img {
+        display: none;
+    }
+}

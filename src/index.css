@@ -1,0 +1,193 @@
+
+/* EB Garamond & Spline Sans */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Spline+Sans:wght@300..700&display=swap');
+
+/* Nunito & Nunito Sans */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+
+:root {
+    --heading: "EB Garamond", serif;
+    --body: "Spline Sans", sans-serif;
+    
+    --heading2: "Nunito", sans-serif;
+    --body2: "Nunito Sans", sans-serif;
+
+    /* Against amber (sc) */
+    --nt2-050: #f1f1f0;
+    --nt2-50: #e3e2e2;
+    --nt2-100: #c7c6c5;
+    --nt2-200: #aaa9a7;
+    --nt2-300: #8e8d8a;
+    --nt2-400: #72706d;
+    --nt2-500: #5b5a57;
+    --nt2-600: #444341;
+    --nt2-700: #2e2d2c;
+    --nt2-800: #171616;
+    --nt2-900: #0b0b0b;
+
+    --nt-050: #ececed;
+    --nt-50: #d9dadb;
+    --nt-100: #b3b5b8;
+    --nt-200: #8d8f94;
+    --nt-300: #676a71;
+    --nt-400: #41454d;
+    --nt-500: #34373e;
+    --nt-600: #27292e;
+    --nt-700: #1a1c1f;
+    --nt-800: #0d0e0f;
+    --nt-900: #060708;
+
+    --p-050: #e8ebf2;
+    --p-50: #d1d7e4;
+    --p-100: #a3afc9;
+    --p-200: #7687ae;
+    --p-300: #485f93;
+    --p-400: #1a3778;
+    --p-500: #152c60;
+    --p-600: #102148;
+    --p-700: #0a1630;
+    --p-800: #050b18;
+    --p-900: #03050c;
+
+    --sc-050: #f9f2e8;
+    --sc-50: #f3e5d1;
+    --sc-100: #e7cba3;
+    --sc-200: #dcb176;
+    --sc-300: #d09748;
+    --sc-400: #c47d1a;
+    --sc-500: #9d6415;
+    --sc-600: #764b10;
+    --sc-700: #4e320a;
+    --sc-800: #271905;
+    --sc-900: #140c03;
+
+    --t-050: #f2e8ec;
+    --t-50: #e4d1d8;
+    --t-100: #c9a3b2;
+    --t-200: #ae768b;
+    --t-300: #934865;
+    --t-400: #781a3e;
+    --t-500: #601532;
+    --t-600: #481025;
+    --t-700: #300a19;
+    --t-800: #18050c;
+    --t-900: #0c0306;
+    
+    --g-100: #a7c4ab;
+    --g-200: #7ba682;
+    --g-300: #4f8958;
+    --g-400: #236b2e;
+    --g-500: #1c5625;
+    --g-600: #15401c;
+    --g-700: #0e2b12;
+}
+
+html {
+    box-sizing: border-box;
+    font-family: var(--body);
+    font-size: 62.5%;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  background-color: var(--nt-050);
+  color: var(--nt-800);
+  font-family: var(--body2);
+  font-size: clamp(1.6rem, 1.45rem + 0.35vw, 1.9rem); 
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading);
+  color: var(--nt-500);
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(3rem, 2.2rem + 2.2vw, 5.2rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin-bottom: 0.5em;
+}
+
+h2 {
+  font-size: clamp(2.4rem, 1.85rem + 1.3vw, 3.4rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-top: 1.75em;
+  margin-bottom: 0.5em;
+}
+
+h3 {
+  font-size: clamp(1.9rem, 1.55rem + 0.75vw, 2.4rem);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  margin-top: 1.5em;
+  margin-bottom: 0.4em;
+}
+
+h4 {
+  font-size: clamp(1.7rem, 1.45rem + 0.45vw, 1.9rem);
+  font-weight: 600;
+  line-height: 1.35;
+  margin-top: 1.25em;
+  margin-bottom: 0.35em;
+}
+
+h5 {
+  font-size: clamp(1.6rem, 1.45rem + 0.35vw, 1.9rem);
+  font-weight: 600;
+  line-height: 1.4;
+  margin-top: 1em;
+  margin-bottom: 0.25em;
+}
+
+h6 {
+  font-size: clamp(1.2rem, 1.1rem + 0.2vw, 1.35rem);
+  font-weight: 600;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 1em;
+  margin-bottom: 0.25em;
+}
+
+:is(h1, h2, h3, h4, h5, h6):first-child {
+  margin-top: 0;
+}
+
+h1 + h2,
+h2 + h3 {
+  margin-top: 0.5em;
+}
+
+p {
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 0 0 1.25em;
+  max-width: 68ch;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.hidden {
+    display: none;
+}
