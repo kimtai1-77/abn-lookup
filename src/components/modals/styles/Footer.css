@@ -31,7 +31,6 @@
 }
 
 .footer-links a:hover {
-	color: var(--p-600);
 	text-decoration: underline;
 }
 
