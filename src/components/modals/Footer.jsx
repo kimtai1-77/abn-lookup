@@ -13,7 +13,7 @@ export function Footer() {
                     <a href="https://abr.business.gov.au/Home/SiteMap">Site map</a>
                 </nav>
                 <span className="footer-copyright">
-                    &copy; 2026 Australian Business Register
+                    &copy; 2026 ABN Lookup
                 </span>
             </div>
         </footer>
