@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { SearchBar } from '@/components/modals/SearchBar'
 import { TopSection } from '@/components/modals/TopSection'
+import { linkNotBuilt } from '@/utils/alertPopups'
 import './styles/Homepage.css'
 
 export function Homepage() {
@@ -68,7 +69,7 @@ const [input, setInput] = useState("");
                     setInput = {setInput}
                     input = {input}
                 />
-                <p>Doing multiple searches? Use <span className='link'>ABN Lookup tools</span> to help you.</p>
+                <p>Doing multiple searches? Use <span className='link' onClick={() => {linkNotBuilt()}} >ABN Lookup tools</span> to help you.</p>
                 
                 <div className="block">
                     <div className="block-header">
@@ -173,7 +174,7 @@ const [input, setInput] = useState("");
                         <h2>ABN data for your systems</h2>
                     </div>
                     <div className='block-text'>
-                        <p>Use our free web services to validate ABNs, pre-fill forms and keep your information accurate and up to date. Learn more about our <span className="link">ABN Lookup web services</span>.</p>
+                        <p>Use our free web services to validate ABNs, pre-fill forms and keep your information accurate and up to date. Learn more about our <span className="link" onClick={() => {linkNotBuilt()}} >ABN Lookup web services</span>.</p>
                     </div>
                 </div>
             </div>

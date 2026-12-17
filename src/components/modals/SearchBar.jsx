@@ -1,4 +1,5 @@
 
+import { featureNotBuilt } from '@/utils/alertPopups'
 import './styles/Searchbar.css'
 
 export function SearchBar({input, setInput}) {
@@ -12,7 +13,9 @@ export function SearchBar({input, setInput}) {
                     value = {input}
                     onChange = {(e) => setInput(e.target.value)}
                 />
-                <button>
+                <button
+                    onClick={() => {featureNotBuilt()}}
+                >
                     <svg
                         xmlns="http://www.w3.org/2000/svg"
                         viewBox="0 -960 960 960"
