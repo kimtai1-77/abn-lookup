@@ -62,3 +62,30 @@
 .nav-search, .nav-tools, .nav-help {
     position: relative;
 }
+
+@media (max-width: 768px) {
+    .links-cont {
+        left: 100px;
+        padding-right: calc(1.6rem + 100px);
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 560px) {
+    .links-cont {
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        left: 48px;
+        height: auto;
+        min-height: 42px;
+        padding: 0;
+        padding-right: 0;
+        gap: 0;
+    }
+
+    .nav-link {
+        min-height: 42px;
+        padding-inline: 1.6rem;
+    }
+}
