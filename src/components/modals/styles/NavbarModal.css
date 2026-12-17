@@ -46,3 +46,22 @@
     color: var(--nt-050);
 }
 
+@media (max-width: 768px) {
+    .menu-cont {
+        width: 100px;
+        padding-inline: 1.2rem;
+    }
+}
+
+@media (max-width: 560px) {
+    .menu-cont {
+        justify-content: center;
+        width: 48px;
+        padding-inline: 0.6rem;
+    }
+
+    .menu-label {
+        display: none;
+    }
+}
+
