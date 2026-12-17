@@ -81,7 +81,7 @@ const [input, setInput] = useState("");
                                 <path d="M21.3,18.7l-3-3l1.4-1.4l3,3l-1.4,1.4Zm-3.6-12L16.3,5.3l3-3l1.4,1.4l-3,3ZM6.3,6.7l-3-3L4.7,2.3l3,3L6.3,6.7Zm-3.6,12L1.3,17.3l3-3l1.4,1.4l-3,3ZM5.83,21l1.63-7.03L2,9.25L9.2,8.63L12,2l2.8,6.63L22,9.25l-5.45,4.72L18.18,21L12,17.27L5.83,21Z"/>
                             </svg>
                         </div>
-                        <h2>Who ABN Lookup is hvvhjvhjvhvhjvhjvvj for</h2>
+                        <h2>Who ABN Lookup is for</h2>
                     </div>
                     <div className='block-text'>
                         <p className="list-intro">ABN Lookup can be used by:</p>
