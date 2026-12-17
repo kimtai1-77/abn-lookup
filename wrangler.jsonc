@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "abn-lookup",
+  "compatibility_date": "2026-12-10",
+
+  // Static assets — matches what is currently deployed (SPA fallback)
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  },
+
+  // Keeps the existing custom domain on every deploy
+  "routes": [
+    { "pattern": "abn.pathwise.systems", "custom_domain": true }
+  ],
+
+  "observability": {
+    "enabled": true
+  }
+}
