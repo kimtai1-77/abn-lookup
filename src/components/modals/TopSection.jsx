@@ -9,7 +9,7 @@ export function TopSection() {
         <div className="top-section-wrapper">
             <div className="top-section-cont">
                 <img id='abn-logo' src={abnLookupLogo} alt="ABN Lookup Logo" />
-                <img src={abrLogo} alt="ABR Logo" />
+                <img className='abr-logo' src={abrLogo} alt="ABR Logo" />
             </div>
         </div>
     </>
