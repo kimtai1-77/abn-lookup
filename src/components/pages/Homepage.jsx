@@ -30,7 +30,7 @@ const [input, setInput] = useState("");
                             >
                             <path d="M12,19L5,12l7-7l7,7l-7,7Z"/>
                         </svg>
-                        Check if an ABN is active or cancelled
+                        <p>Check if an ABN is active or cancelled</p>
                     </li>
                     <li>
                         <svg className='svg-light'
@@ -39,7 +39,7 @@ const [input, setInput] = useState("");
                             >
                             <path d="M12,19L5,12l7-7l7,7l-7,7Z"/>
                         </svg>
-                        See the business type and GST status
+                        <p>See the business type and GST status</p>
                     </li>
                     <li>
                         <svg className='svg-light'
@@ -48,7 +48,7 @@ const [input, setInput] = useState("");
                             >
                             <path d="M12,19L5,12l7-7l7,7l-7,7Z"/>
                         </svg>
-                        View public details provided to the ABR
+                        <p>View public details provided to the ABR</p>
                     </li>
                     <li>
                         <svg className='svg-light'
@@ -57,12 +57,10 @@ const [input, setInput] = useState("");
                             >
                             <path d="M12,19L5,12l7-7l7,7l-7,7Z"/>
                         </svg>
-                        See historical trading names (where available).
+                        <p>See historical trading names (where available).</p>
                     </li>
                 </ul>
-                <p>
-                    No login is needed
-                </p>
+                <p>No login is needed</p>
             </div>
             <div className="main-right">
                 <SearchBar 
@@ -93,7 +91,7 @@ const [input, setInput] = useState("");
                                     >
                                     <path d="M12,19L5,12l7-7l7,7l-7,7Z"/>
                                 </svg>
-                                The public - to check a business before buying
+                                <p>The public - to check a business before buying</p>
                             </li>
                             <li>
                                 <svg 
@@ -102,7 +100,7 @@ const [input, setInput] = useState("");
                                     >
                                     <path d="M12,19L5,12l7-7l7,7l-7,7Z"/>
                                 </svg>
-                                Businesses - to check suppliers, partners or their own details
+                                <p>Businesses - to check suppliers, partners or their own details</p>
                             </li>
                             <li>
                                 <svg 
@@ -111,7 +109,7 @@ const [input, setInput] = useState("");
                                     >
                                     <path d="M12,19L5,12l7-7l7,7l-7,7Z"/>
                                 </svg>
-                                Accountants, tax agents and advisers - to verify business information
+                                <p>Accountants, tax agents and advisers - to verify business information</p>
                             </li>
                             <li>
                                 <svg 
@@ -120,7 +118,7 @@ const [input, setInput] = useState("");
                                     >
                                     <path d="M12,19L5,12l7-7l7,7l-7,7Z"/>
                                 </svg>
-                                Government agencies - to confirm business identity
+                                <p>Government agencies - to confirm business identity</p>
                             </li>
                         </ul>
                     </div>
