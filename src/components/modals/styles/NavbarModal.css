@@ -8,7 +8,7 @@
     position: absolute;
     width: 120px;
     height: 42px;
-    top: 20vh;
+    top: 22vh;
     left: 0;
     right: 0;
     cursor: pointer;
@@ -48,20 +48,59 @@
 
 @media (max-width: 768px) {
     .menu-cont {
-        width: 100px;
-        padding-inline: 1.2rem;
-    }
-}
-
-@media (max-width: 560px) {
-    .menu-cont {
+        position: fixed;
+        top: 0;
+        right: 0;
+        z-index: 101;
         justify-content: center;
-        width: 48px;
+        width: 100%;
+        height: 48px;
         padding-inline: 0.6rem;
+        background-color: var(--nt-050);
+        border: none;
+        box-shadow: 0 2px 12px var(--nt-50);
+    }
+
+    .menu-cont svg {
+        fill: var(--nt-600);
+    }
+
+    .menu-cont:hover,
+    .menu-cont.open {
+        background-color: var(--nt-050);
+    }
+
+    .menu-cont:hover svg,
+    .menu-cont.open svg {
+        fill: var(--nt-600);
+    }
+
+    .menu-cont:hover .menu-label,
+    .menu-cont.open .menu-label {
+        color: var(--nt-600);
     }
 
     .menu-label {
         display: none;
     }
+
+    .main-cont {
+        margin-top: 48px;
+    }
+
+    body.nav-open {
+        overflow: hidden;
+    }
+
+    /* Add overlay for mobile menu. */
+    body.nav-open main::before {
+        content: '';
+        position: fixed;
+        inset: 218px 0 0;
+        z-index: 99;
+        background-color: var(--nt-600);
+        opacity: 0.35;
+    }
 }
+
 

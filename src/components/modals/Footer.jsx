@@ -12,9 +12,9 @@ export function Footer() {
                     <a href="https://abr.business.gov.au/Home/OtherLanguages">Other languages</a>
                     <a href="https://abr.business.gov.au/Home/SiteMap">Site map</a>
                 </nav>
-                <span className="footer-copyright">
+                <p className="footer-copyright small">
                     &copy; 2026 ABN Lookup
-                </span>
+                </p>
             </div>
         </footer>
     )

@@ -1,11 +1,37 @@
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { NavbarSmall } from '@/components/modals/NavbarSmall'
 import './styles/NavbarModal.css'
 
 export function NavbarModal() {
 
 const [isHidden, setIsHidden] = useState(true);
+
+    // Keep page scrolling off while the mobile menu is open.
+    useEffect(() => {
+        const mobile = window.matchMedia('(max-width: 768px)')
+
+        if (!isHidden && mobile.matches) {
+            document.body.classList.add('nav-open')
+
+            // Close the menu when the page outside it is pressed.
+            const closeOutside = (event) => {
+                if (!event.target.closest('.menu-cont, .links-cont')) {
+                    setIsHidden(true)
+                }
+            }
+
+            document.addEventListener('pointerdown', closeOutside)
+
+            return () => {
+                document.removeEventListener('pointerdown', closeOutside)
+                document.body.classList.remove('nav-open')
+            }
+        }
+
+        document.body.classList.remove('nav-open')
+        return () => document.body.classList.remove('nav-open')
+    }, [isHidden])
 
     return <>
         <div className={`menu-cont ${isHidden ? "" : "open"}`}
